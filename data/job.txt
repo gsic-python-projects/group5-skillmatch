@@ -1,0 +1,3 @@
+title=Junior Data Analyst
+required=python, sql, git
+nice=excel, linux, communication

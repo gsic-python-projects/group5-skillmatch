@@ -1,0 +1,8 @@
+Applicant A|python, git, sql, excel|1
+Applicant B|Python, HTML, CSS|0
+Applicant C|python,git,sql,linux,docker|2
+Applicant D|excel, powerpoint|3
+Applicant E|SQL, Python, Git, communication|1
+Applicant F|java, git|2
+Applicant G| python , linux, git |0
+Applicant H|python, sql, git, cloud, linux|1
